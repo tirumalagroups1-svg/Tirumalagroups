@@ -81,7 +81,6 @@ function App() {
       <nav className="navbar">
         <a href="#home" className="brand">
           <span className="tg-logo">TG</span>
-
           <span className="brand-text">
             <strong>TIRUMALA</strong>
             <small>GROUPS</small>
@@ -107,13 +106,8 @@ function App() {
       {/* HERO */}
       <section id="home" className="hero">
         <div className="hero-image">
-          <img
-            src={img("hero-shed.jpg")}
-            alt="Tirumala Groups PEB industrial shed"
-          />
-
+          <img src={img("hero-shed.jpg")} alt="Tirumala Groups PEB industrial shed" />
           <div className="hero-image-overlay"></div>
-
           <div className="hero-image-label">
             <span>PEB</span>
             <small>INDUSTRIAL SOLUTIONS</small>
@@ -145,10 +139,7 @@ function App() {
               Get Free Quote ↗
             </a>
 
-            <a
-              className="btn btn-outline"
-              href={`tel:+91${phone1}`}
-            >
+            <a className="btn btn-outline" href={`tel:+91${phone1}`}>
               Call +91 {phone1}
             </a>
           </div>
@@ -165,7 +156,6 @@ function App() {
       <section id="about" className="section about-section">
         <div className="section-heading">
           <div className="section-number">01 / ABOUT US</div>
-
           <h2>
             Strong foundations.
             <br />
@@ -191,12 +181,10 @@ function App() {
               <strong>PEB</strong>
               <span>Industrial Sheds</span>
             </div>
-
             <div>
               <strong>360°</strong>
               <span>Project Support</span>
             </div>
-
             <div>
               <strong>100%</strong>
               <span>Quality Focus</span>
@@ -207,16 +195,10 @@ function App() {
 
       {/* EXPERTISE IMAGE */}
       <section className="image-banner">
-        <img
-          src={img("industrial-shed.jpg")}
-          alt="Industrial shed construction"
-        />
-
+        <img src={img("industrial-shed.jpg")} alt="Industrial shed construction" />
         <div className="image-banner-overlay"></div>
-
         <div className="image-banner-content">
           <div className="section-number">OUR EXPERTISE</div>
-
           <h2>
             Industrial spaces
             <br />
@@ -229,7 +211,6 @@ function App() {
       <section id="services" className="section">
         <div className="section-heading centered">
           <div className="section-number">02 / OUR SERVICES</div>
-
           <h2>
             Complete Construction
             <br />
@@ -244,11 +225,8 @@ function App() {
                 <span>{service.no}</span>
                 <span>↗</span>
               </div>
-
               <h3>{service.title}</h3>
-
               <p>{service.text}</p>
-
               <div className="service-line"></div>
             </article>
           ))}
@@ -258,15 +236,11 @@ function App() {
       {/* PEB FEATURE */}
       <section className="feature-section">
         <div className="feature-image">
-          <img
-            src={img("warehouse.jpg")}
-            alt="PEB warehouse building"
-          />
+          <img src={img("warehouse.jpg")} alt="PEB warehouse building" />
         </div>
 
         <div className="feature-content">
           <div className="section-number">03 / PEB INDUSTRIAL SHEDS</div>
-
           <h2>
             Efficient.
             <br />
@@ -300,15 +274,11 @@ function App() {
       {/* BUILDING CONSTRUCTION */}
       <section className="feature-section reverse">
         <div className="feature-image">
-          <img
-            src={img("construction.jpg")}
-            alt="Building construction project"
-          />
+          <img src={img("construction.jpg")} alt="Building construction project" />
         </div>
 
         <div className="feature-content">
           <div className="section-number">04 / BUILDING CONSTRUCTION</div>
-
           <h2>
             From concept
             <br />
@@ -332,17 +302,13 @@ function App() {
       {/* STEEL STRUCTURE */}
       <section className="steel-feature">
         <div className="steel-background">
-          <img
-            src={img("steel-structure.jpg")}
-            alt="Structural steel construction"
-          />
+          <img src={img("steel-structure.jpg")} alt="Structural steel construction" />
         </div>
 
         <div className="steel-overlay"></div>
 
         <div className="steel-content">
           <div className="section-number">05 / STEEL STRUCTURES</div>
-
           <h2>
             Precision
             <br />
@@ -369,7 +335,6 @@ function App() {
       <section className="section why-section">
         <div className="section-heading">
           <div className="section-number">06 / WHY TIRUMALA GROUPS</div>
-
           <h2>
             Built on
             <br />
@@ -381,37 +346,22 @@ function App() {
           <div>
             <strong>01</strong>
             <h3>Quality Focus</h3>
-            <p>
-              We focus on dependable materials and professional
-              workmanship.
-            </p>
+            <p>We focus on dependable materials and professional workmanship.</p>
           </div>
-
           <div>
             <strong>02</strong>
             <h3>Practical Solutions</h3>
-            <p>
-              Designs and construction approaches are selected around
-              real project requirements.
-            </p>
+            <p>Designs and construction approaches are selected around real project requirements.</p>
           </div>
-
           <div>
             <strong>03</strong>
             <h3>Project Support</h3>
-            <p>
-              We support customers through planning, execution and
-              project coordination.
-            </p>
+            <p>We support customers through planning, execution and project coordination.</p>
           </div>
-
           <div>
             <strong>04</strong>
             <h3>Reliable Execution</h3>
-            <p>
-              Our goal is to deliver strong structures with systematic
-              project execution.
-            </p>
+            <p>Our goal is to deliver strong structures with systematic project execution.</p>
           </div>
         </div>
       </section>
@@ -420,7 +370,6 @@ function App() {
       <section id="process" className="process-section">
         <div className="section-heading centered">
           <div className="section-number">07 / OUR PROCESS</div>
-
           <h2>
             From idea to
             <br />
@@ -434,25 +383,21 @@ function App() {
             <h3>Requirement</h3>
             <p>Understand your project size, purpose and requirements.</p>
           </div>
-
           <div>
             <span>02</span>
             <h3>Planning</h3>
             <p>Develop a practical approach for the proposed project.</p>
           </div>
-
           <div>
             <span>03</span>
             <h3>Fabrication</h3>
             <p>Prepare structural components according to project needs.</p>
           </div>
-
           <div>
             <span>04</span>
             <h3>Erection</h3>
             <p>Coordinate site erection and structural installation.</p>
           </div>
-
           <div>
             <span>05</span>
             <h3>Completion</h3>
@@ -465,7 +410,6 @@ function App() {
       <section id="projects" className="section gallery-section">
         <div className="section-heading">
           <div className="section-number">08 / PROJECT GALLERY</div>
-
           <h2>
             Structures that
             <br />
@@ -475,10 +419,7 @@ function App() {
 
         <div className="gallery-grid">
           <div className="gallery-item large">
-            <img
-              src={img("peb-project-1.jpg")}
-              alt="PEB industrial project"
-            />
+            <img src={img("peb-project-1.jpg")} alt="PEB industrial project" />
             <div>
               <span>PEB PROJECT</span>
               <strong>Industrial Shed</strong>
@@ -486,10 +427,7 @@ function App() {
           </div>
 
           <div className="gallery-item">
-            <img
-              src={img("peb-project-2.jpg")}
-              alt="Warehouse project"
-            />
+            <img src={img("peb-project-2.jpg")} alt="Warehouse project" />
             <div>
               <span>WAREHOUSE</span>
               <strong>Industrial Facility</strong>
@@ -497,10 +435,7 @@ function App() {
           </div>
 
           <div className="gallery-item">
-            <img
-              src={img("peb-project-3.jpg")}
-              alt="Steel structure project"
-            />
+            <img src={img("peb-project-3.jpg")} alt="Steel structure project" />
             <div>
               <span>STEEL STRUCTURE</span>
               <strong>Structural Work</strong>
@@ -508,10 +443,7 @@ function App() {
           </div>
 
           <div className="gallery-item wide">
-            <img
-              src={img("peb-project-4.jpg")}
-              alt="Building construction project"
-            />
+            <img src={img("peb-project-4.jpg")} alt="Building construction project" />
             <div>
               <span>CONSTRUCTION</span>
               <strong>Building Project</strong>
@@ -524,7 +456,6 @@ function App() {
       <section className="materials-section">
         <div className="section-heading centered">
           <div className="section-number">09 / MATERIALS & SOLUTIONS</div>
-
           <h2>
             Quality materials.
             <br />
@@ -537,17 +468,14 @@ function App() {
             <strong>JSW STEEL</strong>
             <span>Steel solutions</span>
           </div>
-
           <div>
             <strong>TATA STEEL</strong>
             <span>Steel solutions</span>
           </div>
-
           <div>
             <strong>PEB</strong>
             <span>Pre-engineered buildings</span>
           </div>
-
           <div>
             <strong>STRUCTURAL</strong>
             <span>Steel structures</span>
@@ -559,7 +487,6 @@ function App() {
       <section className="section industries-section">
         <div className="section-heading">
           <div className="section-number">10 / INDUSTRIES WE SERVE</div>
-
           <h2>
             Built for
             <br />
@@ -582,7 +509,6 @@ function App() {
       <section className="section faq-section">
         <div className="section-heading centered">
           <div className="section-number">11 / FAQ</div>
-
           <h2>
             Frequently Asked
             <br />
@@ -597,7 +523,6 @@ function App() {
                 {faq.q}
                 <span>+</span>
               </summary>
-
               <p>{faq.a}</p>
             </details>
           ))}
@@ -608,7 +533,6 @@ function App() {
       <section className="cta-section">
         <div>
           <div className="section-number">12 / START YOUR PROJECT</div>
-
           <h2>
             Let's build
             <br />
@@ -627,11 +551,7 @@ function App() {
             >
               WhatsApp Us ↗
             </a>
-
-            <a
-              className="btn btn-light-outline"
-              href={`tel:+91${phone1}`}
-            >
+            <a className="btn btn-light-outline" href={`tel:+91${phone1}`}>
               Call Us
             </a>
           </div>
@@ -643,13 +563,11 @@ function App() {
         <div className="contact-main">
           <div>
             <div className="section-number">13 / CONTACT</div>
-
             <h2>
               TIRUMALA
               <br />
               <em>GROUPS.</em>
             </h2>
-
             <p>
               PEB Industrial Sheds • Building Construction • Contractors
             </p>
@@ -669,9 +587,12 @@ function App() {
             </div>
 
             {/* GST DETAILS */}
-            <div>
-              <span>GSTIN</span>
-              <p>{gstin}</p>
+            <div className="gst-details">
+              <span>GST REGISTRATION DETAILS</span>
+              <p>
+                <strong>GSTIN:</strong> {gstin}
+              </p>
+              <p>TIRUMALA GROUPS</p>
             </div>
 
             {/* ADDRESS AND MAP */}
@@ -710,18 +631,17 @@ function App() {
       <footer>
         <div className="footer-brand">
           <span className="tg-logo">TG</span>
-
           <span>
             <strong>TIRUMALA GROUPS</strong>
             <small>PEB • STEEL • CONSTRUCTION</small>
           </span>
         </div>
 
-        <p>
-          Building the Future with Strength & Quality.
-        </p>
+        <p>Building the Future with Strength & Quality.</p>
 
-        <p>GSTIN: {gstin}</p>
+        <p>
+          <strong>GSTIN:</strong> {gstin}
+        </p>
 
         <p>© 2026 TIRUMALA GROUPS. All Rights Reserved.</p>
       </footer>
