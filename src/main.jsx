@@ -1,13 +1,5 @@
-public/images/
-hero-shed.jpg
-industrial-shed.jpg
-warehouse.jpg
-construction.jpg
-steel-structure.jpg
-peb-project-1.jpg
-peb-project-2.jpg
-peb-project-3.jpg
-peb-project-4.jpgimport React from "react";
+
+import React from "react";
 import { createRoot } from "react-dom/client";
 import "./style.css";
 
@@ -16,6 +8,7 @@ const phone2 = "9108075232";
 const phone3 = "9686714941";
 const whatsapp = "918971294612";
 const email = "Tirumalagroups1@gmail.com";
+const gstin = "29NTDPS7756E1ZT";
 
 const img = (name) => `/images/${name}`;
 
@@ -675,27 +668,43 @@ function App() {
               <a href={`mailto:${email}`}>{email}</a>
             </div>
 
-           <div>
-  <span>ADDRESS</span>
-  <p>
-    01, Pallarahalli,
-    <br />
-    Nelamangala, Bangalore - 562123
-  </p>
+            {/* GST DETAILS */}
+            <div>
+              <span>GSTIN</span>
+              <p>{gstin}</p>
+            </div>
 
-  <div style={{ marginTop: "20px", borderRadius: "12px", overflow: "hidden" }}>
-    <iframe
-      src="https://www.google.com/maps?q=01%2C%20Pallarahalli%2C%20Nelamangala%2C%20Bangalore%20-%20562123&output=embed"
-      width="100%"
-      height="300"
-      style={{ border: 0, display: "block" }}
-      loading="lazy"
-      allowFullScreen
-      referrerPolicy="no-referrer-when-downgrade"
-      title="Tirumala Groups Location"
-    ></iframe>
-  </div>
-</div>
+            {/* ADDRESS AND MAP */}
+            <div>
+              <span>ADDRESS</span>
+              <p>
+                01, Pallarahalli,
+                <br />
+                Nelamangala, Bangalore - 562123
+              </p>
+
+              <div
+                style={{
+                  marginTop: "20px",
+                  borderRadius: "12px",
+                  overflow: "hidden",
+                }}
+              >
+                <iframe
+                  src="https://www.google.com/maps?q=01%2C%20Pallarahalli%2C%20Nelamangala%2C%20Bangalore%20-%20562123&output=embed"
+                  width="100%"
+                  height="300"
+                  style={{ border: 0, display: "block" }}
+                  loading="lazy"
+                  allowFullScreen
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Tirumala Groups Location"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* FOOTER */}
       <footer>
@@ -711,6 +720,8 @@ function App() {
         <p>
           Building the Future with Strength & Quality.
         </p>
+
+        <p>GSTIN: {gstin}</p>
 
         <p>© 2026 TIRUMALA GROUPS. All Rights Reserved.</p>
       </footer>
